@@ -6,6 +6,8 @@ To that end, we have a few MySQL Views defined which pivot the form submissions 
 
 I've used a lot of JavaScript to make up for some of the deficiencies in the forms plugin (such as making multi-part forms for election submission that count the number of times you submitted based on the number of candidates you said you had, making a unit selector widget that picks from a list, etc).
 
+One other issue of note is that because we're still using the CF7 forms, a lot of the JavaScript is dependent on things defined in the forms, which have to be edited in the admin area in the WordPress GUI. So any coding that requires modifications to the forms themselves will need to be coordinated with some manual editing in the UI when you deploy. (Unless you re-implement the entire forms in the plugin, which would require adding more DB tables to store them in)
+
 ### What's where in the database
 
 Name | Type | Purpose
