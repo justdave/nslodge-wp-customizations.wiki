@@ -37,7 +37,7 @@ js/report-scout.js | JS injected into the scout information page in the unit ele
 js/report-unit.js | JS injected into the unit information page in the unit election report form
 js/ballot.js | JS injected into the ballot generator page
 js/unit-picker.js | This is the generic version of the unit picker widget. Pages that use it and don't do complicated things with it just load this.
-js/chapter-meetings.js | JS injected into the chapter meetings page on the website. Operators the chapter-selector for displaying meeting times.
+js/chapter-meetings.js | JS injected into the chapter meetings page on the website. Operates the chapter-selector for displaying meeting times.
 js/report-complete.js | JS injected into the "thanks for submitting" page after filing a unit election report. Its main purpose is to do the calculations to tell them how many adult candidates they're allowed.
 js/adult-nomination.js | JS injected into the adult nomination form
 css/chart-colors.css | define the colors for the pretty graphs here (used site-wide)
